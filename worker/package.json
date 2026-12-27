@@ -1,0 +1,1 @@
+{"name":"vetlearn-histologi-worker","private":true,"type":"module","scripts":{"dev":"wrangler dev","deploy":"wrangler deploy","test":"node --test ../tests/backend.test.mjs"},"devDependencies":{"wrangler":"^4.0.0"}}

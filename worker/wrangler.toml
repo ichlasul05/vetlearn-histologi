@@ -1,0 +1,17 @@
+name = "vetlearn-histologi"
+main = "src/index.mjs"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Change these before deployment.
+ALLOWED_ORIGIN = "https://ichlasul05.github.io"
+OPENAI_MODEL = "gpt-4.1-mini"
+DAILY_USER_LIMIT = "15"
+DAILY_GLOBAL_LIMIT = "300"
+# Empty means tutor uses general knowledge, not uploaded course material.
+OPENAI_VECTOR_STORE_ID = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "vetlearn-histologi"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
